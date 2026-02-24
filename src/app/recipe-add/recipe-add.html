@@ -1,4 +1,4 @@
-<form (submit)="salvarReceita()">
+<form (submit)="salvarReceita($event)">
     <input [formField]="receitaForm.nome" placeholder="Nome">
     <input [formField]="receitaForm.descricao" placeholder="Descrição">
     <input [formField]="receitaForm.authorEmail" placeholder="E-mail do Autor">
