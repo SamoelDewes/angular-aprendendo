@@ -1,7 +1,28 @@
 <form (submit)="salvarReceita($event)">
     <input [formField]="receitaForm.nome" placeholder="Nome">
+    @if(receitaForm.nome().invalid() && receitaForm.nome().touched()) {
+        <ul class="erros">
+            @for (erro of receitaForm.nome().errors(); track erro.kind) {
+                <li>{{ erro.message }}</li> 
+            }
+        </ul>
+    }
     <input [formField]="receitaForm.descricao" placeholder="Descrição">
+    @if(receitaForm.descricao().invalid() && receitaForm.descricao().touched()) {
+        <ul class="erros">
+            @for (erro of receitaForm.descricao().errors(); track erro.kind) {
+                <li>{{ erro.message }}</li> 
+            }
+        </ul>
+    }
     <input [formField]="receitaForm.authorEmail" placeholder="E-mail do Autor">
+    @if(receitaForm.authorEmail().invalid() && receitaForm.authorEmail().touched()) {
+        <ul class="erros">
+            @for (erro of receitaForm.authorEmail().errors(); track erro.kind) {
+                <li>{{ erro.message }}</li> 
+            }
+        </ul>
+    }
     
     <button mat-button color="primary" type="submit">Cadastrar</button>
 </form>
