@@ -5,6 +5,7 @@ export const MOCK_RECIPES: RecipeModel[] = [
 		id: 1,
 		name: 'Espaguete à Carbonara',
 		description: 'Um prato clássico de massa italiana.',
+		authorEmail: 'mario@chef.it',
 		imgUrl: 'https://placehold.co/600x100/png?text=Espaguete+Carbonara',
 		isFavorited: true,
 		ingredients: [
@@ -19,6 +20,7 @@ export const MOCK_RECIPES: RecipeModel[] = [
 		id: 2,
 		name: 'Salada Caprese',
 		description: 'Uma salada italiana simples e refrescante.',
+		authorEmail: 'giulia@chef.it',
 		imgUrl: 'https://placehold.co/600x100/png?text=Salada+Caprese',
 		isFavorited: false,
 		ingredients: [

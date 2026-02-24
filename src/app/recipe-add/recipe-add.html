@@ -1,5 +1,7 @@
-<form [formGroup]="receitaForm" (ngSubmit)="salvarReceita()">
-    <input formControlName="nome" placeholder="nome">
-    <input formControlName="descricao" placeholder="descricao">
+<form (submit)="salvarReceita()">
+    <input [formField]="receitaForm.nome" placeholder="Nome">
+    <input [formField]="receitaForm.descricao" placeholder="Descrição">
+    <input [formField]="receitaForm.authorEmail" placeholder="E-mail do Autor">
+    
     <button mat-button color="primary" type="submit">Cadastrar</button>
 </form>
