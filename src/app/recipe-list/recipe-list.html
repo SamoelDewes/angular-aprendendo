@@ -1,0 +1,12 @@
+<div>
+    <input type="text" [(ngModel)]="searchTerm" placeholder="Filtro de receita">
+    <p>Termo de busca: {{ searchTerm() }}</p>
+
+    <ul>
+        @for (receita of filteredRecipes(); track receita.id) {
+        <li>
+            <a [routerLink]="['/receita/', receita.id]">{{ receita.name }}</a>
+        </li>
+        }
+    </ul>
+</div>

@@ -1,0 +1,36 @@
+@if(receita(); as r){
+<div class="container">
+    <div>
+        <h1 class="titulo"> {{r.name}}
+
+            @if (r.isFavorited) {
+            ⭐
+            }
+        </h1>
+
+
+        <h2 class="descricao"> {{r.description}} </h2>
+    </div>
+    <div>
+        <img [src]="r.imgUrl">
+    </div>
+    <div>
+        <h1>Quantidade de porções: {{porcao()}}</h1>
+        <button (click)="onClickAumentarPorcao()">+1 porção</button>
+        <button (click)="onClickDiminuirPorcao()">-1 Porção</button>
+        <br>
+        <h1>Igredientes:</h1>
+        <div class="igrediente">
+            <ul>
+                @for (igrediente of igredientesAjustados(); track igrediente.name) {
+                <li>
+                    {{igrediente.quantity}} {{igrediente.unit}} de {{igrediente.name}}
+                </li>
+                }
+            </ul>
+        </div>
+    </div>
+</div>
+} @else {
+    <h1>Receita não encontrada...</h1>
+}
