@@ -1,11 +1,11 @@
 import { Component, computed, inject, signal, OnInit } from '@angular/core';
 import { RecipeModel } from '../models';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { Recipe } from '../recipe';
 
 @Component({
 	selector: 'app-recipe-detail',
-	imports: [],
+	imports: [RouterLink],
 	templateUrl: './recipe-detail.html',
 	styleUrl: './recipe-detail.css',
 })

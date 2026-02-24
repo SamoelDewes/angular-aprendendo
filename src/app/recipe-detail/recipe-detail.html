@@ -1,6 +1,7 @@
 @if(receita(); as r){
 <div class="container">
     <div>
+        <button [routerLink]="['/receita']">Voltar</button>
         <h1 class="titulo"> {{r.name}}
 
             @if (r.isFavorited) {
